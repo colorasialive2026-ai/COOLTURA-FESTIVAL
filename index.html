@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ETATIX - Event Detail</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f3f5f9;margin:0}
+.container{max-width:900px;margin:auto;background:#fff;min-height:100vh}
+header{background:#17349f;color:#fff;padding:20px;font-size:28px;font-weight:bold}
+.hero{padding:40px}
+.tabs{display:flex;gap:12px;border-bottom:1px solid #ddd;padding:0 20px}
+.tabs button{flex:1;padding:14px;border:none;background:#fff;font-weight:700;cursor:pointer}
+.tabs button.active{color:#17349f;border-bottom:3px solid #17349f}
+.panel{display:none;padding:20px;line-height:1.8}
+.panel.active{display:block}
+footer{
+margin-top:40px;
+background:linear-gradient(180deg,#17349f,#0d1f63);
+color:#fff;
+padding:40px 24px 130px;
+}
+.footer-card{
+border:1px solid rgba(255,255,255,.12);
+background:rgba(255,255,255,.05);
+border-radius:20px;
+padding:24px;
+}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.footer-title{font-weight:bold;margin-bottom:10px}
+.footer-link{display:block;color:#dbe4ff;text-decoration:none;margin:8px 0}
+.copy{text-align:center;border-top:1px solid rgba(255,255,255,.15);margin-top:24px;padding-top:18px}
+@media(max-width:768px){
+.footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>ETATIX ID</header>
+
+<div class="hero">
+<h1>Saement Fest 2026</h1>
+<p>Contoh file HTML dasar. Salin konten event Anda ke bagian panel di bawah.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="showPanel('desc',this)">Deskripsi</button>
+<button onclick="showPanel('syarat',this)">Syarat & Ketentuan</button>
+<button onclick="showPanel('fasilitas',this)">Fasilitas Event</button>
+</div>
+
+<div id="desc" class="panel active">
+<h2>Deskripsi</h2>
+<p>Isi deskripsi event...</p>
+</div>
+
+<div id="syarat" class="panel">
+<h2>Syarat & Ketentuan</h2>
+<p>Isi syarat & ketentuan...</p>
+</div>
+
+<div id="fasilitas" class="panel">
+<h2>Fasilitas Event</h2>
+<p>Isi fasilitas event...</p>
+</div>
+
+<footer>
+<div class="footer-card">
+<div class="footer-grid">
+<div>
+<div class="footer-title">ETATIX ID</div>
+<p>Platform ticketing untuk konser, festival, seminar, dan berbagai event.</p>
+</div>
+<div>
+<div class="footer-title">Menu</div>
+<a href="#" class="footer-link">Tentang Kami</a>
+<a href="#" class="footer-link">FAQ</a>
+<a href="#" class="footer-link">Hubungi Kami</a>
+</div>
+</div>
+<div class="copy">© 2026 ETATIX ID. All Rights Reserved.</div>
+</div>
+</footer>
+</div>
+
+<script>
+function showPanel(id,btn){
+document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+}
+</script>
+</body>
+</html>
